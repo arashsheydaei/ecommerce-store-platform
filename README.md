@@ -9,6 +9,10 @@
 
 </div>
 
+<p align="center">[![Live site](https://img.shields.io/badge/🌐_Live_site-ramshidmall.ir-C6FF5A?style=for-the-badge&labelColor=1b2a4a)](https://ramshidmall.ir)</p>
+
+> Source code is private — try the live version. · کد خصوصیه؛ نسخه‌ی زنده رو ببینید.
+
 ## ✨ E-commerce Store Platform
 
 A complete production online store built for a client: fast storefront, payment gateway, admin dashboard, support system and third-party integrations.
